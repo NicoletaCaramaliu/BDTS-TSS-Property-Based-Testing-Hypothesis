@@ -14,3 +14,11 @@ if __name__ == '__main__':
     print_hi('PyCharm')
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
+
+
+from src.password_validator import valideaza_parola
+
+print(valideaza_parola("Abcdef12!"))
+print(valideaza_parola("abcdef12!"))
+print(valideaza_parola("Abcd12!"))
+print(valideaza_parola("Abc def12!"))
